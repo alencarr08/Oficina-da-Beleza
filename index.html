@@ -10,6 +10,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-photo img,
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+  </style>
 </head>
 <body>
   <div class="announcement"><span class="sparkle">✦</span> Seu momento de cuidado começa aqui <span class="sparkle">✦</span></div>
@@ -41,9 +50,10 @@
         </div>
         <div class="hero-note"><span class="rating-star">★</span><strong>5,0/5</strong><span>no Google · 110 avaliações</span></div>
       </div>
+
       <div class="hero-visual">
         <div class="hero-photo photo-slot photo-hero">
-          <div class="photo-placeholder"><span class="placeholder-icon">✧</span><strong>FOTO PRINCIPAL DO SALÃO</strong><small>Substitua por uma foto oficial do Google Maps</small></div>
+          <img src="fotos/foto-principal.jpeg" alt="Ambiente da Oficina da Beleza">
         </div>
         <div class="floating-stamp"><span>BELEZA</span><b>✳</b><span>É CUIDAR<br>DE VOCÊ</span></div>
         <div class="floating-leaf">✧</div>
@@ -55,7 +65,11 @@
       <div class="section-kicker">BEM-VINDA À OFICINA</div>
       <div class="intro-grid">
         <h2>Seu cuidado merece<br><em>um lugar especial.</em></h2>
-        <div class="intro-copy"><p>Na Oficina da Beleza Esthetic & Hair, cada visita é uma oportunidade de renovar a autoestima e reservar um momento só seu.</p><p>Um ambiente acolhedor, profissionais atenciosas e carinho em cada etapa do atendimento.</p><a class="under-link" href="#contato">Venha conhecer <span>↗</span></a></div>
+        <div class="intro-copy">
+          <p>Na Oficina da Beleza Esthetic & Hair, cada visita é uma oportunidade de renovar a autoestima e reservar um momento só seu.</p>
+          <p>Um ambiente acolhedor, profissionais atenciosas e carinho em cada etapa do atendimento.</p>
+          <a class="under-link" href="#contato">Venha conhecer <span>↗</span></a>
+        </div>
       </div>
       <div class="values">
         <div class="value"><span class="value-icon">✂</span><strong>Beleza com cuidado</strong><small>Atenção aos detalhes em cada serviço.</small></div>
@@ -79,11 +93,20 @@
     </section>
 
     <section class="gallery section-pad" id="galeria">
-      <div class="section-heading gallery-heading"><div><div class="section-kicker">UM OLHAR POR DENTRO</div><h2>Detalhes que fazem<br><em>a diferença.</em></h2></div><p>Conheça o ambiente e os resultados da Oficina da Beleza.</p></div>
+      <div class="section-heading gallery-heading">
+        <div><div class="section-kicker">UM OLHAR POR DENTRO</div><h2>Detalhes que fazem<br><em>a diferença.</em></h2></div>
+        <p>Conheça o ambiente e os resultados da Oficina da Beleza.</p>
+      </div>
       <div class="gallery-grid">
-        <div class="gallery-item gallery-large photo-slot"><div class="photo-placeholder"><span class="placeholder-icon">✧</span><strong>FOTO DO AMBIENTE</strong><small>foto-oficial-02.jpeg</small></div></div>
-        <div class="gallery-item photo-slot"><div class="photo-placeholder"><span class="placeholder-icon">✂</span><strong>FOTO DE CABELO</strong><small>foto-oficial-03.jpeg</small></div></div>
-        <div class="gallery-item photo-slot"><div class="photo-placeholder"><span class="placeholder-icon">♡</span><strong>FOTO DE UNHAS / ESTÉTICA</strong><small>foto-oficial-04.jpeg</small></div></div>
+        <div class="gallery-item gallery-large photo-slot">
+          <img src="fotos/foto-ambiente.jpeg" alt="Interior da Oficina da Beleza">
+        </div>
+        <div class="gallery-item photo-slot">
+          <div class="photo-placeholder"><span class="placeholder-icon">✂</span><strong>FOTO DE CABELO</strong><small>foto-cabelo.jpeg</small></div>
+        </div>
+        <div class="gallery-item photo-slot">
+          <div class="photo-placeholder"><span class="placeholder-icon">♡</span><strong>FOTO DE UNHAS / ESTÉTICA</strong><small>foto-unhas.jpeg</small></div>
+        </div>
       </div>
       <p class="gallery-note">As áreas acima são espaços reservados para as fotos oficiais do estabelecimento. Veja como inserir as imagens no arquivo LEIA-ME.</p>
     </section>
@@ -97,12 +120,25 @@
     </section>
 
     <section class="contact section-pad" id="contato">
-      <div class="contact-copy"><div class="section-kicker">VAMOS MARCAR SEU MOMENTO?</div><h2>Seu próximo cuidado<br>começa com um <em>oi.</em></h2><p>Entre em contato para consultar serviços, valores e horários disponíveis.</p><a class="button button-light" href="https://wa.me/5511912849553?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20na%20Oficina%20da%20Beleza." target="_blank" rel="noopener"><span class="wa-symbol">◉</span> Chamar no WhatsApp <span>↗</span></a></div>
-      <div class="contact-details"><div class="detail"><span>ENDEREÇO</span><p>Rua Djalma Pessolato, 28<br>Interlagos · São Paulo / SP</p><a href="https://www.google.com.br/maps/place/Oficina+da+Beleza+Esthetic+%26+Hair/@-23.7009036,-46.7036025,2026m/data=!3m1!1e3!4m6!3m5!1s0x94ce4ff74d5f491d:0x981b7803ce7cde43!8m2!3d-23.7066836!4d-46.6895146!16s%2Fg%2F11yd13kcvn" target="_blank" rel="noopener">Como chegar ↗</a></div><div class="detail"><span>WHATSAPP / TELEFONE</span><p>(11) 91284-9553</p><a href="tel:+5511912849553">Ligar agora ↗</a></div><div class="detail"><span>HORÁRIO INFORMADO</span><p>Terça a sábado<br>09h30 às 19h30</p><small>Confirme possíveis alterações pelo WhatsApp.</small></div></div>
+      <div class="contact-copy">
+        <div class="section-kicker">VAMOS MARCAR SEU MOMENTO?</div>
+        <h2>Seu próximo cuidado<br>começa com um <em>oi.</em></h2>
+        <p>Entre em contato para consultar serviços, valores e horários disponíveis.</p>
+        <a class="button button-light" href="https://wa.me/5511912849553?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20na%20Oficina%20da%20Beleza." target="_blank" rel="noopener"><span class="wa-symbol">◉</span> Chamar no WhatsApp <span>↗</span></a>
+      </div>
+      <div class="contact-details">
+        <div class="detail"><span>ENDEREÇO</span><p>Rua Djalma Pessolato, 28<br>Interlagos · São Paulo / SP</p><a href="https://www.google.com.br/maps/place/Oficina+da+Beleza+Esthetic+%26+Hair/@-23.7009036,-46.7036025,2026m/data=!3m1!1e3!4m6!3m5!1s0x94ce4ff74d5f491d:0x981b7803ce7cde43!8m2!3d-23.7066836!4d-46.6895146!16s%2Fg%2F11yd13kcvn" target="_blank" rel="noopener">Como chegar ↗</a></div>
+        <div class="detail"><span>WHATSAPP / TELEFONE</span><p>(11) 91284-9553</p><a href="tel:+5511912849553">Ligar agora ↗</a></div>
+        <div class="detail"><span>HORÁRIO INFORMADO</span><p>Terça a sábado<br>09h30 às 19h30</p><small>Confirme possíveis alterações pelo WhatsApp.</small></div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer"><a class="brand footer-brand" href="#topo"><span class="brand-mark">OB</span><span class="brand-copy"><strong>OFICINA DA BELEZA</strong><small>ESTHETIC & HAIR</small></span></a><span>Um momento de cuidado, só seu. <b>✧</b></span><a href="#topo" class="back-top">VOLTAR AO TOPO ↑</a></footer>
+  <footer class="footer">
+    <a class="brand footer-brand" href="#topo"><span class="brand-mark">OB</span><span class="brand-copy"><strong>OFICINA DA BELEZA</strong><small>ESTHETIC & HAIR</small></span></a>
+    <span>Um momento de cuidado, só seu. <b>✧</b></span>
+    <a href="#topo" class="back-top">VOLTAR AO TOPO ↑</a>
+  </footer>
 
   <a class="whatsapp-float" href="https://wa.me/5511912849553?text=Olá!%20Gostaria%20de%20agendar%20um%20horário." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><span class="wa-pulse"></span><span class="wa-symbol">◉</span></a>
   <script src="script.js"></script>
