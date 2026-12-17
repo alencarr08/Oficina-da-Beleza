@@ -1,0 +1,40 @@
+OFICINA DA BELEZA ESTHETIC & HAIR
+=================================
+
+ARQUIVOS
+- index.html: estrutura do site
+- style.css: visual, responsividade e animações
+- script.js: menu mobile
+- fotos/: coloque aqui as fotos oficiais do estabelecimento
+
+FOTOS OFICIAIS DO GOOGLE MAPS
+O link do Maps identifica o estabelecimento, mas não fornece URLs diretas e estáveis dos arquivos de imagem. Para não fingir que fotos genéricas são fotos oficiais, o site vem com espaços reservados.
+
+Como inserir:
+1. Abra o perfil oficial no Google Maps.
+2. Na seção "Fotos", escolha imagens que o estabelecimento publicou ou que tenha autorização para usar.
+3. Salve os arquivos localmente, respeitando direitos e permissões.
+4. Coloque as imagens na pasta fotos/ com estes nomes:
+   - foto-principal.jpg
+   - foto-ambiente.jpg
+   - foto-cabelo.jpg
+   - foto-unhas.jpg
+5. No index.html, encontre os blocos com as classes photo-hero e gallery-item.
+6. Para cada bloco, substitua o conteúdo interno por:
+   <img src="fotos/foto-principal.jpg" alt="Interior da Oficina da Beleza">
+   Ajuste o nome do arquivo em cada bloco. No style.css, adicione:
+   .photo-slot img { width:100%; height:100%; object-fit:cover; display:block; }
+
+IMPORTANTE
+- Confirme com o salão se os serviços e horários estão atualizados antes de publicar.
+- O site usa os serviços citados nas informações públicas e avaliações, mas não afirma preços.
+- O número de WhatsApp e o endereço foram preenchidos com os dados públicos encontrados.
+- As fotos oficiais não foram copiadas automaticamente do Google Maps.
+- As avaliações estão ligadas ao perfil do Google Maps.
+
+PUBLICAR NO GITHUB PAGES
+1. Crie um repositório no GitHub.
+2. Envie index.html, style.css, script.js e a pasta fotos/.
+3. Vá em Settings > Pages.
+4. Em Build and deployment, selecione Deploy from a branch.
+5. Escolha a branch main e a pasta /(root), salve.
